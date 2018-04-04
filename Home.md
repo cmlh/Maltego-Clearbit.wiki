@@ -7,3 +7,12 @@ All Clearbit API endpoints are supported that integrate with [Maltego] entities 
 1. [Logo](https://clearbit.com/docs#logo-api) with the `size` parameter set at `48` and the `format` parameter as `png`
 
 1. [Name to Domain](https://haveibeenpwned.com/API/v2#AllBreaches)
+
+# Maltego
+## Transform Setting
+### API Key
+A @Clearbit API Key can be obtained from their [Dashboard](https://dashboard.clearbit.com/signup).
+
+An API Key is required for both the [Risk API](https://clearbit.com/docs#risk-api) and [Name to Domain API](https://clearbit.com/docs#name-to-domain-api).
+
+Pricing for more than <50K requests to their Risk API is available on their [web site](https://clearbit.com/pricing).
