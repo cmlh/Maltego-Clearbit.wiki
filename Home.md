@@ -5,7 +5,7 @@
 All Clearbit API endpoints are supported that integrate with [Maltego] entities and includes the following:
 
 1. [Risk](https://clearbit.com/docs#risk-api)
-1. [Name to Domain](https://clearbit.com/docs#name-to-domain-api)
+1. [Name to Domain](https://clearbit.com/docs#name-to-domain-api) [(Company API Version 2017-09-12)](https://clearbit.com/docs#versioning)
 1. [Autocomplete](https://clearbit.com/docs#autocomplete-api)
 1. [Logo](https://clearbit.com/docs#logo-api) with the `size` parameter set at `48` and the `format` parameter as `png`
 
