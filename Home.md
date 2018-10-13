@@ -10,10 +10,30 @@ All Clearbit API endpoints are supported that integrate with [Maltego] entities 
 1. [Logo](https://clearbit.com/docs#logo-api) with the `size` parameter set at `48` and the `format` parameter as `png`
 
 # Maltego
-## Transform Setting
-### API Key
+## Installation
+
+The **Maltego Transform Hub is the preferred installation method** for end users with Maltego clients from [v3.6 "Chlorine" release](http://maltego.blogspot.com.au/2015/02/calling-all-transform-writers-and.html) and onwards, i.e. v4.1 "m4", "CE" (Community Edition), "Classic" and "XL".
+
+End users with Maltego clients prior to the [v3.6 "Chlorine" release](http://maltego.blogspot.com.au/2015/02/calling-all-transform-writers-and.html), i.e. v3.3 "Radium", v3.4 "Tungsten" and v.3.5 "Carbon" are **no longer supported** due to the rotation of the X.509 Certificate in these versions [of the Maltego clients].
+ 
+### Maltego Transform Hub
+The @Clearbit Maltego integration can be installed with the Maltego Transform Hub by dragging the mouse over and then clicking the _"Install"_ button as per the following screenshot of the Maltego Client User Interface (UI):
+
+![m4 Transform Hub](https://github.com/cmlh/Maltego-Clearbit/raw/gh-pages/images/Transform_Hub.png)
+
+#### Maltego Transform Setting
+
+##### ClearbitAPI Key
+
 A @Clearbit API Key can be obtained from their [Dashboard](https://dashboard.clearbit.com/signup).
 
 An API Key is required for both the [Risk API](https://clearbit.com/docs#risk-api) and [Name to Domain API](https://clearbit.com/docs#name-to-domain-api).
 
 Pricing for more than <50K requests to their Risk API is available on their [web site](https://clearbit.com/pricing).
+
+###### Upon Installation
+
+The @Clearbit API Key is then entered into respective field of the Maltego "_Clearbit_" dialog box:
+
+![m4 Transform Setting](https://raw.githubusercontent.com/cmlh/Maltego-Clearbit/gh-pages/images/Transform_Setting-API_Key.PNG)
+
