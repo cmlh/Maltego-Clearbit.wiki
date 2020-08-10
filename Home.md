@@ -37,3 +37,16 @@ The @Clearbit API Key is then entered into respective field of the Maltego "_Cle
 
 ![m4 Transform Setting](https://raw.githubusercontent.com/cmlh/Maltego-Clearbit/gh-pages/images/Transform_Setting-API_Key.PNG)
 
+###### Replace @Clearbit API Key
+
+1. Click _Details_ on _Home_->_Transform Hub_->_Clearbit_
+
+![Transform Hub](https://github.com/cmlh/Maltego-Clearbit/raw/gh-pages/images/Transform_Hub-Installed-Details.PNG)
+
+1. Click _Settings_
+
+![Transform Hub](https://github.com/cmlh/Maltego-Clearbit/raw/gh-pages/images/Transform_Seed_Details.png)
+
+1. Enter the replacement @Clearbit API Key into the _Transform Seed Settings_
+
+![Transform Seed Settings](https://github.com/cmlh/Maltego-Clearbit/blob/gh-pages/images/Transform_Seed_Setting.PNG)
