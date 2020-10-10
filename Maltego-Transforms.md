@@ -1,0 +1,5 @@
+1. From "E-mail Address" `maltego.EmailAddress` To [Risk](https://clearbit.com/docs#risk-api)
+1. From "Hash" `maltego.IPAddress` To [Risk](https://clearbit.com/docs#risk-api)
+1. From "Company" [Name] `maltego.Company` to [[Name to] Domain](https://clearbit.com/docs#name-to-domain-api)
+1. From "Company" [Name] `maltego.Company` to [Autocomplete Domain](https://clearbit.com/docs#autocomplete-api)
+1. From "Domain" `maltego.Domain` to [Logo](https://clearbit.com/docs#logo-api)
